@@ -1,0 +1,10 @@
+Clap    Clap your hands.
+Nod    Move your chin down and up.
+Squint    Narrow your eyes a little.
+Stamp    Stamp your boots.
+
+Simon Says
+শুধু “Simon says” শুনলে কাজটি করো।
+“Simon says stamp your boots.”
+“Clap!”
+এবার কি হাততালি দেবে?

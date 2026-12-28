@@ -1,0 +1,9 @@
+Bell    ঘণ্টা    →
+Handlebars    হ্যান্ডেল    →
+Saddle    বসার আসন    →
+Chain    চেইন    →
+Pedal    প্যাডেল    →
+Wheel    চাকা    →
+
+Which part goes ding?
+The bell goes ding.
