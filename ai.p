@@ -18,3 +18,5 @@ read those files
 
 Now Create a new image inside the folder with the help of rules.
 Look at the ref image '2.jpeg' inside the same folder and Update the Image.
+
+Page No - 6

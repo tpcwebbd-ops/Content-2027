@@ -1,0 +1,40 @@
+Read and strictly follow:
+
+- rules.txt
+- content-planner-2027/January-2027.txt
+
+Target Month: January-2027
+Target Day: January-2
+
+1. Create all 10 content folders and 46 complete UTF-8 text
+   files inside Content-2027/{Target Month}/{Target Day}/
+   according to the planner and rules.txt.
+
+2. Open the approved images in Ref/Content/Example Content/
+   and use each as the design reference for its matching post.
+
+   - 04-post-12-10  Which Fruit Has Star-Shaped Slices.png
+   - 06-post-15-30  Can You Spot the Trick in Simon Says.png
+   - 09-post-19-10  Which Part of a Bicycle Goes Ding.png
+
+3. Generate three high-quality, ready-to-publish PNG images
+   for the corresponding 04, 06 and 09 post folders of the
+   target day.
+
+   Match the respective reference images' design, layout,
+   illustration quality, typography, colors and branding.
+   Use 4:5 portrait format and the original TPC logo.
+
+4. Use each folder's title.txt, content.txt and caption.txt
+   to generate its image. Save each image using the title-based
+   filename specified in rules.txt.
+
+5. Verify all content, spelling, translations, illustrations,
+   labels, arrows, filenames and folder counts. Correct any
+   mistakes before finishing.
+
+IMPORTANT:
+- Work only on the target day.
+- Preserve approved reference images and source files.
+- Generate actual images, not just image prompts.
+- Complete all tasks and provide a final summary with image links.

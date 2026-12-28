@@ -1,0 +1,8 @@
+How Many Boxes Are in the Toy Shop?
+Singular	Plural
+One doll	Two dolls
+One kite	Four kites
+One robot	Two robots
+One box	Three _____
+
+How many boxes are in the Plural column?
