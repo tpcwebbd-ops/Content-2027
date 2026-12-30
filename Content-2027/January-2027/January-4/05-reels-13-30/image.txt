@@ -1,0 +1,11 @@
+Is It Drizzling or Pouring?
+
+Raindrop    বৃষ্টির ফোঁটা
+It’s drizzling.
+Drizzle    গুঁড়ি গুঁড়ি বৃষ্টি
+
+Pour    মুষলধারে বৃষ্টি হওয়া
+Downpour    হঠাৎ শুরু হওয়া ভারী বৃষ্টি
+
+How would you describe the rain now?
+It’s pouring!

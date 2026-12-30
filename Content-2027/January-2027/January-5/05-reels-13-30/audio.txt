@@ -1,0 +1,6 @@
+Which bag would you carry gently?
+One bag holds books with sturdy covers.
+The other holds a glass vase.
+The vase is fragile. It can break easily, so carry it gently.
+Which bag needs a “Fragile” label?
+The bag with the vase.

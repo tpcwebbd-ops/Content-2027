@@ -1,0 +1,7 @@
+Is the train arriving or departing?
+Imagine you’re on the platform at a station.
+Trains arrive when they pull in.
+They depart when they leave.
+Look at this train. It’s moving away from the platform.
+What’s happening?
+The train is departing.

@@ -1,0 +1,8 @@
+Which Animal Is a Predator?
+A fox is chasing a rabbit.
+The fox is the predator.
+The rabbit is the prey.
+A predator hunts another animal for food.
+Prey is the animal being hunted.
+Which animal is trying to escape?
+The rabbit.

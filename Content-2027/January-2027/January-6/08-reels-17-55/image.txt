@@ -1,0 +1,13 @@
+How Far Away Is the Lighthouse?
+
+Nearby    কাছেই
+A boat is nearby.
+
+Horizon    দিগন্ত
+দূরে যেখানে সাগর আর আকাশ মিশেছে বলে মনে হয়।
+
+Faint    ক্ষীণ
+The lighthouse looks tiny. Its light is faint.
+
+Is it nearby or distant?
+It’s distant. বাতিঘরটি অনেক দূরে।

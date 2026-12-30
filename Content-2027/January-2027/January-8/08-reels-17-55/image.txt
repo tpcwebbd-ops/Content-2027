@@ -1,0 +1,9 @@
+Which Jar Has Fewer Beans?
+A bean is one seed.
+Jar A has a few beans: four.
+Jar B has seven beans.
+Four is fewer than seven.
+Fewer compares two groups.
+Fewest names the smallest number in three or more groups.
+Which jar has fewer?
+The jar with four has fewer beans.

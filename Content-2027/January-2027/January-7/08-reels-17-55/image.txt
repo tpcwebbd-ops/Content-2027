@@ -1,0 +1,12 @@
+Where Is the Star in the Picture?
+
+Corner    কোণ
+Edge    ধার
+Border    চারপাশের পটি
+The blue strip is the border.
+
+Look right in the middle.
+ঠিক মাঝখানে তাকাও।
+
+Where is the star?
+In the center. ঠিক মাঝখানে।

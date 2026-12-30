@@ -1,0 +1,10 @@
+Which Part of Your Hand Has Creases?
+
+Palm	হাতের তালু
+Wrist	কবজি
+Thumb	বুড়ো আঙুল
+Knuckle	আঙুলের গাঁট
+Fingernail	হাতের নখ
+
+Where do you see creases near your thumb?
+My palm has creases.

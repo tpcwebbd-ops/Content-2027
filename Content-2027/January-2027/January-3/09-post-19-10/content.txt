@@ -1,0 +1,10 @@
+Where Do You Put Your Bag on This Train?
+
+Luggage rack	ব্যাগ রাখার তাক
+Aisle	দুই সারি সিটের মাঝের পথ
+Armrest	সিটের হাতল
+Window	জানালা
+Door	দরজা
+
+Where does your bag go?
+My bag goes on the luggage rack.

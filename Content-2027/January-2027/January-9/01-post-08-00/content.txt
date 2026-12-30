@@ -1,0 +1,7 @@
+How Many Hooves Do Three Donkeys Have?
+Singular | Plural
+One zebra | Two zebras
+One camel | Three camels
+One donkey | Four donkeys
+One hoof | Twelve _____
+Count the hooves on three donkeys.

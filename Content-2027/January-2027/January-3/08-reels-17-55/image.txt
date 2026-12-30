@@ -1,0 +1,11 @@
+Which Spoon Is the Shortest?
+
+Compare three spoons.
+তিনটি চামচের হাতলের শেষ প্রান্তগুলো এক লাইনে রাখো।
+
+Blue    Short    ছোট
+Green    Shorter    আরও ছোট
+Red    Shortest    সবচেয়ে ছোট
+
+Point to the red spoon.
+This is the shortest.

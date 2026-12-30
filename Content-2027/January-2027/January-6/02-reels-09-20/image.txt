@@ -1,0 +1,11 @@
+Is the Train Arriving or Departing?
+
+Platform    প্ল্যাটফর্ম
+Station    স্টেশন
+
+Arrive    এসে পৌঁছানো
+Depart    ছেড়ে যাওয়া
+
+ট্রেনটি প্ল্যাটফর্ম ছেড়ে যাচ্ছে।
+What’s happening?
+The train is departing.

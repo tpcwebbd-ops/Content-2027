@@ -1,0 +1,8 @@
+Which Shape Has Exactly Five Sides?
+Triangle — ত্রিভুজ
+Pentagon — পঞ্চভুজ
+Rectangle — আয়তক্ষেত্র
+Oval — ডিম্বাকৃতি
+Hexagon — ষড়ভুজ
+Circle — বৃত্ত
+আমার পাঁচটি বাহু আর পাঁচটি কোণ। আমার নাম কী?

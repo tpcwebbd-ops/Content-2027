@@ -1,0 +1,7 @@
+Can You Count the Sandwiches?
+Singular | Plural
+One plate | Two plates
+One cup | Three cups
+One napkin | Four napkins
+One sandwich | Six _____
+Count the sandwiches on both plates.

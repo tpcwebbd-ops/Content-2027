@@ -1,0 +1,11 @@
+Which Part of a Plane Gives It Lift?
+
+Fuselage	বিমানের মূল দেহ
+Cockpit	বিমান চালানোর কক্ষ
+Wing	ডানা
+Jet engine	জেট ইঞ্জিন
+Tail fin	লেজের খাড়া অংশ
+Landing gear	চাকা ও চাকার সহায়ক কাঠামো
+
+Which two parts help the plane rise into the air?
+The wings provide lift.

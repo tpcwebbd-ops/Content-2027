@@ -1,0 +1,9 @@
+How Many Mice Live in the Barn?
+
+Singular	Plural
+One goat	Two goats
+One mule	Three mules
+One horse	Four horses
+One mouse	Five _____
+
+How many mice can you count in the bottom right picture?

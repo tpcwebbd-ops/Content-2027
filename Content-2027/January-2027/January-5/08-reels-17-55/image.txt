@@ -1,0 +1,15 @@
+Can You Spot the Odd Pattern?
+
+Three pieces of cloth
+
+Striped    ডোরাকাটা
+The first two have stripes.
+
+Spotted    গোল গোল ফোঁটা দেওয়া
+A spotted pattern has dots.
+
+Plain    একরঙা, নকশাহীন
+The third piece has no lines or dots.
+
+Which one is different?
+The plain one.

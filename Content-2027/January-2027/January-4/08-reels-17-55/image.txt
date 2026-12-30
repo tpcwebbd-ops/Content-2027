@@ -1,0 +1,12 @@
+How Does the Towel Feel?
+
+Dry    শুকনো
+Absorb    শুষে নেওয়া
+A dry towel can absorb water.
+
+Soaked    পুরোপুরি ভেজা
+
+একটু ভেজা, কিন্তু পানি ঝরছে না।
+Is it soaked or damp?
+It’s damp.
+Damp    সামান্য ভেজা

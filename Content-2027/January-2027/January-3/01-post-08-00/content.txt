@@ -1,0 +1,9 @@
+Can You Count the Puppies at the Shelter?
+
+Singular	Plural
+One bunny	Two bunnies
+One kitten	Four kittens
+One dog	Two dogs
+One puppy	Three _____
+
+How many puppies are in the last row of the Plural column?

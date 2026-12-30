@@ -1,0 +1,9 @@
+How Many Buses Stop Here?
+
+Singular	Plural
+One van	Three vans
+One truck	Two trucks
+One taxi	Four taxis
+One bus	Two _____
+
+How many buses are in the bottom right picture?

@@ -1,0 +1,12 @@
+Which Part of a Boat Steers It?
+
+Bow	নৌকার সামনের অংশ
+Stern	নৌকার পেছনের অংশ
+Hull	নৌকার মূল কাঠামো
+Mast	মাস্তুল
+Sail	পাল
+Rudder	হাল
+
+The sail catches the wind.
+Which part changes the boat’s direction?
+The rudder steers the sailboat.

@@ -1,0 +1,7 @@
+How Many Berries Are in the Basket?
+Singular | Plural
+One basket | Two baskets
+One cherry | Three cherries
+One peach | Four peaches
+One berry | Six _____
+Eight berries. Two are eaten. How many remain?

@@ -1,0 +1,9 @@
+How Many Paintbrushes Do We Need?
+
+Singular	Plural
+One canvas	Two canvases
+One easel	Three easels
+One palette	Four palettes
+One paintbrush	Three _____
+
+How many paintbrushes are in the bottom right picture?
