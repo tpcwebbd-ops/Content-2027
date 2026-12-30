@@ -1,0 +1,7 @@
+Singular	Plural
+One pea	Four peas
+One pod	Two pods
+One tendril	Two tendrils
+One leaf	Two _____
+
+How many peas and leaves can you see?

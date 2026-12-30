@@ -1,0 +1,9 @@
+Which Animal Says Cluck?
+
+Duck    Quack, quack!
+Cow    Moo, moo!
+Cat    Meow, meow!
+
+Cluck, cluck!
+Is it the duck or the hen?
+It’s the hen!
