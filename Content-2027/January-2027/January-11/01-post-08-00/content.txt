@@ -1,0 +1,10 @@
+How Many Scarves Are in the Wardrobe?
+
+Singular	Plural
+One coat	Two coats
+One sweater	Three sweaters
+One mitten	Four mittens
+One scarf	Six _____
+
+Look at the three shelves on the right.
+Each shelf holds two scarves. How many are there in all?

@@ -1,0 +1,11 @@
+Where Is the Title on This Book?
+
+Front cover	সামনের মলাট
+Spine	বইয়ের বাঁধাই করা পাশ
+Page	পৃষ্ঠা
+Back cover	পেছনের মলাট
+Title	বইয়ের নাম
+
+Close the book. Look at the front and the side.
+Where can you see the title?
+The title is on the front cover and the spine.

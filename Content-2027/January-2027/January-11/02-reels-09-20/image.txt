@@ -1,0 +1,12 @@
+Can You See Through the Fog?
+
+Mist	হালকা কুয়াশা
+I can still see the red roof next door.
+
+Thick fog	ঘন কুয়াশা
+I can’t even see the house!
+
+Visibility	দৃশ্যমানতা
+Is visibility good or poor?
+Visibility is poor.
+বেশি দূর দেখা যায় না।
