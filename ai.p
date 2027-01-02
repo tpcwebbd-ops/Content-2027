@@ -1,9 +1,4 @@
-Look at the caption for all 4 post content inside 'TPC-Content-2027/Content-2027/January-2027/January-3/...'
+Look at the caption all 10 content inside 'TPC-Content-2027/Content-2027/January-2027/January-3/...'
 
-here is 4 post content list 
-01-post-07-30
-04-post-12-25
-06-post-15-00
-09-post-20-45
 
-Now Please Update all others caption inside January-3 folder, now update reels and shorts caption.
+Now Please Update rules.txt so it will generate this kind of content in next time.

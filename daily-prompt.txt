@@ -4,7 +4,7 @@ Read and strictly follow:
 - content-planner-2027/January-2027.txt
 
 Target Month: January-2027
-Target Day: January-8
+Target Day: January-11
 
 1. Create all 10 content folders and 46 complete UTF-8 text
    files inside Content-2027/{Target Month}/{Target Day}/
