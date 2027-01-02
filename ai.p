@@ -6,4 +6,4 @@ here is 4 post content list
 06-post-15-00
 09-post-20-45
 
-Now Give me 3 short example of caption for first 3 of them [post, reels, shorts]
+Now Please Update all others caption inside January-3 folder, now update reels and shorts caption.
