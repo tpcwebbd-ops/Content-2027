@@ -1,14 +1,8 @@
-Look at the content.txt
-```
-Bell    ঘণ্টা    →
-Handlebars    হ্যান্ডেল    →
-Saddle    বসার আসন    →
-Chain    চেইন    →
-Pedal    প্যাডেল    →
-Wheel    চাকা    →
+Look at the caption for all 10 content inside 'TPC-Content-2027/Content-2027/January-2027/January-3/...'
 
-Which part goes ding?
-The bell goes ding.
+Now look at those file based on folder name 
+post - content.txt 
+reels - image.txt
+shorts - prompt.txt 
 
-```
-and Image, and Logo. read this file and look at the imag and logo for example. I will create new images from new content. Now wait for my content. 
+Now Give me 3 short example of caption for first 3 of them [post, reels, shorts]
